@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "failed",
-  "evaluated_at": "2026-12-08T22:02:12.569966Z",
+  "evaluated_at": "2026-12-10T00:59:25.008406Z",
   "reason": "workflow_failure",
   "source_health": {},
   "minimum_source_health": 0.6,
