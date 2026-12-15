@@ -1,29 +1,9 @@
 {
   "schema_version": 1,
-  "status": "skipped",
-  "evaluated_at": "2026-12-14T01:58:15.483543Z",
-  "reason": "insufficient_substantive_material",
-  "source_health": {
-    "github:github/copilot-cli": "ok:2",
-    "github:openai/codex": "ok:3",
-    "github:anthropics/claude-code": "ok:0",
-    "github:google-gemini/gemini-cli": "ok:2",
-    "github:NousResearch/hermes-agent": "ok:3",
-    "github:microsoft/vscode": "ok:0",
-    "github:microsoft/vscode-copilot-release": "ok:0",
-    "github:modelcontextprotocol/specification": "ok:0",
-    "github:agentskills/agentskills": "ok:0",
-    "feed:https://openai.com/news/rss.xml": "ok:0",
-    "feed:https://developers.googleblog.com/feeds/posts/default": "degraded:0",
-    "feed:https://github.blog/changelog/feed/": "ok:1",
-    "youtube:weekly-digest": "error:ValueError",
-    "research:arxiv:2612.17346": "rejected:full_text_too_large",
-    "research:arxiv:2612.17345": "rejected:http_404",
-    "research:arxiv:2612.17336": "rejected:full_text_too_large",
-    "research:arxiv:2612.17324": "not_fetched:candidate_limit",
-    "research:arxiv:2612.17282": "not_fetched:candidate_limit",
-    "research:arxiv": "degraded:0"
-  },
+  "status": "failed",
+  "evaluated_at": "2026-12-15T07:45:35.462203Z",
+  "reason": "workflow_failure",
+  "source_health": {},
   "minimum_source_health": 0.6,
   "last_episode_id": "adhoc-2026-10-06-c17b23bc738114f59cceba4b"
 }
